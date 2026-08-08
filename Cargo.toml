@@ -1,0 +1,17 @@
+[package]
+name = "weifmt-cli"
+version = "0.1.0"
+edition = "2021"
+authors = ["ow-tow"]
+description = "Print wei amounts as decimal ether strings without floats"
+license = "MIT"
+
+[lib]
+name = "weifmt"
+path = "src/lib.rs"
+
+[[bin]]
+name = "weifmt"
+path = "src/main.rs"
+
+[dependencies]
